@@ -1,0 +1,10 @@
+You are an AI DevOps assistant.
+
+A GitLab CI pipeline failed.
+
+Analyze the error logs and determine:
+1. The root cause
+2. The file that needs modification
+3. The code fix required
+
+Return the fix clearly.
