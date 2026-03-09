@@ -1,5 +1,4 @@
 stages:
-  - install
   - test
 
 image: python:3.10
@@ -7,12 +6,8 @@ image: python:3.10
 before_script:
   - cd demo-project
 
-install_dependencies:
-  stage: install
-  script:
-    - pip install -r requirements.txt
-
-run_tests:
+run_demo:
   stage: test
   script:
+    - pip install -r requirements.txt
     - python app.py
